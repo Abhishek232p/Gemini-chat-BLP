@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Chat Blueprint",
+  "description": "A full-stack conversational assistant client built with React and Gemini, based on the 'Build Your Own ChatGPT' blueprint. It supports text chat, streaming responses, and conversation history.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
